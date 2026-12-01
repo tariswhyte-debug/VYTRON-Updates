@@ -1,1 +1,20 @@
-{"version":"1.0.2","versionCode":3,"apkUrl":"https://github.com/tariswhyte-debug/VYTRON-Updates/releases/download/v1.0.2/VYTRON-Android-APK.apk","sha256":"b3c5e7fcfcd0232da989a42ba812533bac20142149521415905548ba9246fa4c"}
+{
+  "version": "1.0.3",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/tariswhyte-debug/VYTRON-Updates/releases/download/v1.0.3/VYTRON-Android-APK.apk",
+  "sha256": "a09e43fec8200befb5731945649649fce9aaef27e7f38c5bd15d13751bb89135",
+  "changes": [
+    {
+      "title": "Update screen",
+      "details": "View release information before choosing to update."
+    },
+    {
+      "title": "Release notes",
+      "details": "See a What's new table for each app version."
+    },
+    {
+      "title": "Background downloads",
+      "details": "Receive an installation notification when an update finishes downloading."
+    }
+  ]
+}
